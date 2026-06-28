@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Interactive pricing component</title>
+
+</head>
+<body>
+  <img class="logo" src="images/pattern-circles.svg" alt="logo"> 
+  <header>
+    <h1>Simple, traffic-based pricing</h1>
+    <p>Sign-up for our 30-day trial.</p> 
+    <p>No credit card required.</p> 
+  </header>
+  <main>
+    <div class="offer">
+      <div id="inline_container" class="order">
+      <h2 id="inline_h2"> <Span id="view">100K</Span> PAGEVIEWS</h2>
+      <div id="inline_price" class="price">
+        <span id="result">$16.00</span>
+        <p>/month</p>  
+      </div>
+
+
+      <input id="slide" type="range" class="slider" min="0" max="4" step="1">
+      
+      </div>
+      <div class="discount_container">
+        <div class="discount">
+          <p>Monthly Billing</p>
+          <div class="switcher_container" id="switcher_container">
+            <input type="checkbox" class="switcher" id="switcher">
+          </div>    
+          <p>Yearly Billing </p>
+        </div>
+        <span class="orange"> -25%  <span>discount</span></span>
+      </div>
+    </div>
+
+
+    <div class="submit">
+      <div class="adv_container">
+      <div class="advantages">
+        <img src="images/icon-check.svg" alt="check_icon">
+        <p>Unlimited websites</p>       
+      </div>
+      <div class="advantages">
+        <img src="images/icon-check.svg" alt="check_icon">
+        <p> 100% data ownership</p>
+      </div>
+      <div class="advantages">
+        <img src="images/icon-check.svg" alt="check_icon">
+        <p>Email reports</p> 
+      </div>
+      </div>
+
+
+      <button class="start">Start my trial</button>
+    </div>
+  </main>
+
+<script src="main.js"></script>
+  
+</body>
+</html>
